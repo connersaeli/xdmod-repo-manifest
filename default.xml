@@ -15,6 +15,12 @@
         alias="ryanrath"
         fetch="https://github.com/ryanrath"
     />
+    <remote
+        name="gmdean"
+        alias="gmdean"
+        fetch="ssh://git@github.com/eiffel777"
+
+    />
     <default
         remote="ubccr"
         revision="symfony_migration"
@@ -56,14 +62,12 @@
     <project
         name="xdmod-ondemand"
 	groups="ondemand"
-	revision="main"
     >
         <linkfile src="." dest="xdmod/open_xdmod/modules/ondemand" />
     </project>
     <project
         name="xdmod-introspection"
 	groups="introspection"
-	revision="main"
     >
         <linkfile src="." dest="xdmod/open_xdmod/modules/introspection" />
     </project>
@@ -82,6 +86,14 @@
         revision="symfony_migration"
     >
         <linkfile src="." dest="xdmod/open_xdmod/modules/cloudbank"/>
+    </project>
+    <project
+        name="xdmod-kubernetes"
+        groups="kubernetes"
+        remote="gmdean"
+        revision="main"
+    >
+        <linkfile src="." dest="xdmod/open_xdmod/modules/kubernetes"/>
     </project>
 
     <!--
