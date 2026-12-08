@@ -47,7 +47,7 @@
     </project>
     <project
 	name="xdmod-supremm"
-	remote="conner"
+	remote="ubccr"
 	groups="supremm"
 	revision="symfony_migration"
     >
