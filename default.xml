@@ -47,7 +47,6 @@
         name="xdmod-appkernels"
         groups="appkernels"
 	remote="ubccr"
-	revision="symfony_migration"
     >
         <linkfile src="." dest="xdmod/open_xdmod/modules/appkernels" />
     </project>
@@ -55,19 +54,20 @@
 	name="xdmod-supremm"
 	remote="ubccr"
 	groups="supremm"
-	revision="symfony_migration"
     >
         <linkfile src="." dest="xdmod/open_xdmod/modules/supremm" />
     </project>
     <project
         name="xdmod-ondemand"
 	groups="ondemand"
+	revision="main"
     >
         <linkfile src="." dest="xdmod/open_xdmod/modules/ondemand" />
     </project>
     <project
         name="xdmod-introspection"
 	groups="introspection"
+	revision="main"
     >
         <linkfile src="." dest="xdmod/open_xdmod/modules/introspection" />
     </project>
@@ -83,7 +83,6 @@
         name="xdmod-cloudbank"
         groups="cloudbank"
         remote="ryanrath"
-        revision="symfony_migration"
     >
         <linkfile src="." dest="xdmod/open_xdmod/modules/cloudbank"/>
     </project>
