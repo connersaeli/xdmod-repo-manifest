@@ -28,7 +28,11 @@
     <project
         name="xdmod"
         groups="xdmod"
+<<<<<<< Updated upstream
         remote="conner"
+=======
+        remote="ubccr"
+>>>>>>> Stashed changes
         revision="symfony_migration-Tokens"
     />
 
