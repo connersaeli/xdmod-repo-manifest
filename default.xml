@@ -70,7 +70,7 @@
     <project
         name="xdmod-xsede"
 	groups="xsede"
-	remote="connersaeli"
+	remote="conner"
         revision="symfony_changes"
     >
         <linkfile src="." dest="xdmod/open_xdmod/modules/xsede" />
