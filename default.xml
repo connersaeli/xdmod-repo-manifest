@@ -46,7 +46,8 @@
     <project
         name="xdmod-appkernels"
         groups="appkernels"
-	remote="ubccr"
+	remote="conner"
+	revision="symfony_migration-Cleanup"
     >
         <linkfile src="." dest="xdmod/open_xdmod/modules/appkernels" />
     </project>
