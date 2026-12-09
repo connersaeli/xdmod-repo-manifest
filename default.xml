@@ -53,7 +53,7 @@
     </project>
     <project
 	name="xdmod-supremm"
-	remote="ubccr"
+	remote="conner"
 	groups="supremm"
 	revision="symfony_migration-Tokens"
     >
