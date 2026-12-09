@@ -18,7 +18,7 @@
     <remote
         name="gmdean"
         alias="gmdean"
-        fetch="ssh://git@github.com/eiffel777"
+        fetch="https://github.com/eiffel777"
 
     />
     <default
