@@ -47,7 +47,7 @@
         name="xdmod-appkernels"
         groups="appkernels"
 	remote="conner"
-	revision="symfony_migration-Cleanup"
+	revision="symfony_migration-Tokens"
     >
         <linkfile src="." dest="xdmod/open_xdmod/modules/appkernels" />
     </project>
@@ -55,6 +55,7 @@
 	name="xdmod-supremm"
 	remote="ubccr"
 	groups="supremm"
+	revision="symfony_migration-Tokens"
     >
         <linkfile src="." dest="xdmod/open_xdmod/modules/supremm" />
     </project>
@@ -76,7 +77,7 @@
         name="xdmod-xsede"
 	groups="xsede"
 	remote="conner"
-        revision="symfony_changes"
+        revision="symfony_migration-Tokens"
     >
         <linkfile src="." dest="xdmod/open_xdmod/modules/xsede" />
     </project>
