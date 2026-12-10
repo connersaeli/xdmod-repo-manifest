@@ -34,7 +34,7 @@
     <project
         name="xdmod"
         groups="xdmod"
-        remote="ubccr"
+        remote="conner"
 	revision="symfony_migration-Tokens"
     />
 
