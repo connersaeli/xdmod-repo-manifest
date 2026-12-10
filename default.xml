@@ -35,6 +35,7 @@
         name="xdmod"
         groups="xdmod"
         remote="ubccr"
+	revision="symfony_migration-Tokens"
     />
 
     <!--
