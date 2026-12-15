@@ -48,7 +48,7 @@
         name="xdmod-appkernels"
         groups="appkernels"
 	remote="conner"
-	revision="symfony_migration-Tokens"
+	revision="symfony_migration-TokensCleanup"
     >
         <linkfile src="." dest="xdmod/open_xdmod/modules/appkernels" />
     </project>
