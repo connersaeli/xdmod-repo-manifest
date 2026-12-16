@@ -34,8 +34,6 @@
     <project
         name="xdmod"
         groups="xdmod"
-        remote="conner"
-	revision="symfony_migration-Tokens"
     />
 
     <!--
@@ -54,9 +52,7 @@
     </project>
     <project
 	name="xdmod-supremm"
-	remote="conner"
 	groups="supremm"
-	revision="symfony_migration-Tokens"
     >
         <linkfile src="." dest="xdmod/open_xdmod/modules/supremm" />
     </project>
