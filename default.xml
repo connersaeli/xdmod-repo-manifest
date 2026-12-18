@@ -34,8 +34,6 @@
     <project
         name="xdmod"
         groups="xdmod"
-	remote="conner"
-	revision="sm_fix_symfony_command_handler-changes"
     />
 
     <!--
